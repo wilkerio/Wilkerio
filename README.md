@@ -16,17 +16,31 @@ I turn <strong>business workflows</strong> into <strong>software people actually
 
 <br>
 
-<a href="https://www.linkedin.com/in/wilkerjunio"><img src="https://img.shields.io/badge/LinkedIn-wilkerjunio-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<div align="center">
+<a href="https://wa.me/5561992495005"><img src="./art/en/btn-whatsapp.svg" height="54" alt="WhatsApp" /></a>
 &nbsp;
-<a href="https://wilkerdigital.com.br"><img src="https://img.shields.io/badge/Website-wilkerdigital.com.br-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:contato@wilkerdigital.com.br"><img src="./art/en/btn-email.svg" height="54" alt="Email" /></a>
 &nbsp;
-<a href="mailto:contato@wilkerdigital.com.br"><img src="https://img.shields.io/badge/Email-contato@wilkerdigital.com.br-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/wilkerjunio"><img src="./art/en/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://wa.me/5561992495005"><img src="https://img.shields.io/badge/WhatsApp-+55%2061%2099249--5005-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://wilkerdigital.com.br"><img src="./art/en/btn-site.svg" height="54" alt="Website" /></a>
 &nbsp;
-<a href="https://www.workana.com/freelancer/2544f3280e4cff66b6f68d4bec4a2b88"><img src="https://img.shields.io/badge/Workana-profile-00a650?style=for-the-badge" alt="Workana" /></a>
+<a href="https://wilkerdigital.com.br/assets/curriculo-wilker-junio.pdf"><img src="./art/en/btn-cv.svg" height="54" alt="Resume (PDF)" /></a>
+</div>
 
 <br>
+
+<a href="#about"><strong>About</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#build"><strong>What I build</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#stack"><strong>Stack</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#work"><strong>Projects</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#talk"><strong>Contact</strong></a>
+
+<br><br>
 
 <img src="./stack.svg" width="756" alt="Languages and tools" />
 
@@ -34,28 +48,80 @@ I turn <strong>business workflows</strong> into <strong>software people actually
 
 <div align="center"><img src="./art/divider.svg" width="900" alt="Separator" /></div>
 
+<br>
+
+<a id="about"></a>
+
 ## <img src="./art/en/h-about.svg" width="900" alt="About" />
+
+<table>
+<tr>
+<td>
 
 I'm a Full Stack developer based in **Brasília, Brazil**, building software since **2020**, and founder of **[Wilker Soluções Digitais](https://wilkerdigital.com.br)**. I design, build and ship web systems, CRMs, SaaS platforms and automations for companies across Brazil.
 
 I start from the customer's process, understand the rules and deliver something simpler to operate, maintain and scale: from the interface to APIs, the database and integrations.
 
+</td>
+</tr>
+</table>
+
+<br>
+
+<a id="build"></a>
+
 ## <img src="./art/en/h-build.svg" width="900" alt="What I build" />
 
-| Area | What I deliver |
-|---|---|
-| 🏢 **Business systems** | Custom CRMs, dashboards, funnels, contracts, Pix and card billing, permissions |
-| ⚙️ **Integrations & automation** | APIs, webhooks, WhatsApp, Instagram (official Meta API), payments and email |
-| 🧠 **Applied AI** | Agents and assistants inside real workflows, with send limits and human handoff |
-| 🌐 **Web** | Fast sites and applications running in production for real clients |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏢 Business systems**
+
+Custom CRMs, dashboards, funnels, contracts, Pix and card billing, permissions
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Integrations & automation**
+
+APIs, webhooks, WhatsApp, Instagram (official Meta API), payments and email
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Applied AI**
+
+Agents and assistants inside real workflows, with send limits and human handoff
+
+</td>
+<td width="50%" valign="top">
+
+**🌐 Web**
+
+Fast sites and applications running in production for real clients
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<a id="stack"></a>
 
 ## <img src="./art/en/h-stack.svg" width="900" alt="Stack" />
 
-<div align="center"><img src="./art/en/stack-chips.svg" width="900" alt="Front end: TypeScript · JavaScript · React · Vite · Tailwind CSS | Back end: Node.js · Python · Go (reading and maintenance) · REST APIs | Data: PostgreSQL · Supabase · SQLite | Infra: Docker · nginx · Linux · GitHub Actions | Security: authentication, row-level security, OWASP practices and LGPD" /></div>
+<div align="center"><img src="./art/en/stack-chips.svg" width="900" alt="Front end: TypeScript · JavaScript · React · Vite · Tailwind CSS | Back end: Node.js · Python · Go (reading and maintenance) · REST APIs | Data: PostgreSQL · Supabase · SQLite | Infra: Docker · nginx · Linux · GitHub Actions | Security: authentication, row-level security, OWASP practices and LGPD" /></div>
 
 <div align="center">
 <img src="./languages-en.svg" width="700" alt="Language distribution across public repositories" />
 </div>
+
+<br>
+
+<a id="work"></a>
 
 ## <img src="./art/en/h-work.svg" width="900" alt="Selected work" />
 
@@ -69,7 +135,7 @@ I start from the customer's process, understand the rules and deliver something 
 
 Go server over WebSocket, JavaScript client, authentication, load balancer, Discord bot and automated deployment.
 
-<sub>Real-time · Server architecture · Infra</sub>
+<sub>Real-time · Server architecture · Infra</sub><br><sub><a href="https://github.com/wilkerio/Warhex.io">View on GitHub →</a></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -80,7 +146,7 @@ Go server over WebSocket, JavaScript client, authentication, load balancer, Disc
 
 Scheduling, clients, finances and a members club, with a public page per shop. React 19, TanStack Start and Supabase.
 
-<sub>SaaS · React · Supabase · Drizzle</sub>
+<sub>SaaS · React · Supabase · Drizzle</sub><br><sub><a href="https://github.com/wilkerio/meurecorter">View on GitHub →</a></sub>
 
 </td>
 </tr>
@@ -123,11 +189,31 @@ CRM and credit operations with a document portal and AI analysis, 161 backend fu
 
 <div align="center"><sub>Portfolio samples, as shown on wilkerdigital.com.br.</sub></div>
 
+<br>
+
+<a id="training"></a>
+
 ## <img src="./art/en/h-training.svg" width="900" alt="Training" />
+
+<table>
+<tr>
+<td>
 
 Six in-person certificates from **Escola SAGA** (3 months each, attendance above 85%): Digital Painting, Image Compositing, Visual Effects and Motion Graphics, and Audiovisual Editing (Photoshop, Premiere and After Effects).
 
+</td>
+</tr>
+</table>
+
+<br>
+
+<a id="talk"></a>
+
 ## <img src="./art/en/h-talk.svg" width="900" alt="Let's talk" />
+
+<table>
+<tr>
+<td>
 
 I'm looking for a full-time **Full Stack Developer** position on a remote team. If you're hiring, reach out:
 
@@ -147,7 +233,12 @@ I'm looking for a full-time **Full Stack Developer** position on a remote team. 
 - ✉️ Email: [contato@wilkerdigital.com.br](mailto:contato@wilkerdigital.com.br)
 - 💼 LinkedIn: [linkedin.com/in/wilkerjunio](https://www.linkedin.com/in/wilkerjunio)
 - 🌐 Website: [wilkerdigital.com.br](https://wilkerdigital.com.br)
-- 📄 [Download résumé (PDF)](https://wilkerdigital.com.br/assets/curriculo-wilker-junio.pdf)
+- 🧾 Workana: [freelancer profile](https://www.workana.com/freelancer/2544f3280e4cff66b6f68d4bec4a2b88)
+- 📄 Resume: [Download (PDF)](https://wilkerdigital.com.br/assets/curriculo-wilker-junio.pdf)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 <sub>Brasília, Brazil · Working with clients across the country</sub>
