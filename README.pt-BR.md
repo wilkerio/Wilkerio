@@ -110,6 +110,19 @@ CRM e operações de crédito, com portal de documentos e análise por IA, 161 f
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-crm-yampi.svg" width="440" alt="CRM integrado a loja virtual (Yampi)" /><br><sub>CRM integrado a loja virtual (Yampi)</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-whatsapp-ia.svg" width="440" alt="Atendimento via WhatsApp com IA (projeto de portfólio)" /><br><sub>Atendimento via WhatsApp com IA (projeto de portfólio)</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-cacambas.svg" width="440" alt="Sistema de gestão para empresas de caçambas" /><br><sub>Sistema de gestão para empresas de caçambas</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-clinicas.svg" width="440" alt="Sistema de gestão para clínicas" /><br><sub>Sistema de gestão para clínicas</sub></td>
+</tr>
+</table>
+
+<div align="center"><sub>Amostras do portfólio, como no site wilkerdigital.com.br.</sub></div>
+
 ## <img src="./art/pt-BR/h-training.svg" width="900" alt="Formação" />
 
 Seis certificados presenciais da **Escola SAGA** (3 meses cada, frequência acima de 85%): Pintura Digital, Composição de Imagens, Efeitos Visuais e Motion Graphics e Edição Audiovisual (Photoshop, Premiere e After Effects).

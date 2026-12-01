@@ -110,6 +110,19 @@ CRM and credit operations with a document portal and AI analysis, 161 backend fu
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-crm-yampi.svg" width="440" alt="CRM integrated with an online store (Yampi)" /><br><sub>CRM integrated with an online store (Yampi)</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-whatsapp-ia.svg" width="440" alt="AI-powered WhatsApp customer service (portfolio project)" /><br><sub>AI-powered WhatsApp customer service (portfolio project)</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-cacambas.svg" width="440" alt="Management system for dumpster rental companies" /><br><sub>Management system for dumpster rental companies</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-clinicas.svg" width="440" alt="Management system for clinics" /><br><sub>Management system for clinics</sub></td>
+</tr>
+</table>
+
+<div align="center"><sub>Portfolio samples, as shown on wilkerdigital.com.br.</sub></div>
+
 ## <img src="./art/en/h-training.svg" width="900" alt="Training" />
 
 Six in-person certificates from **Escola SAGA** (3 months each, attendance above 85%): Digital Painting, Image Compositing, Visual Effects and Motion Graphics, and Audiovisual Editing (Photoshop, Premiere and After Effects).
