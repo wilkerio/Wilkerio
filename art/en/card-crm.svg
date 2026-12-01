@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="96" viewBox="0 0 440 96" role="img" aria-label="Wilker Digital CRM, In production · private code"><title>Wilker Digital CRM, In production · private code</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a5c"/><stop offset="1" stop-color="#050b1f"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#1677ff" stop-opacity="0"/><stop offset=".25" stop-color="#1677ff"/><stop offset=".75" stop-color="#2ee6ff"/><stop offset="1" stop-color="#2ee6ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#9fe9ff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect x="2" y="2" width="436" height="92" rx="16" fill="url(#bg)"/>
+<rect x="2" y="2" width="436" height="92" rx="16" fill="none" stroke="#f5b301" stroke-width="2.5" stroke-dasharray="60 340" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;-1200" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="2" y="2" width="436" height="92" rx="16" fill="none" stroke="#f5b301" stroke-opacity=".3" stroke-width="1.5"/>
+<rect x="20" y="22" width="5" height="52" rx="2.5" fill="#f5b301"/>
+<text x="40" y="54" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="800" fill="#ffffff">Wilker Digital CRM</text>
+<text x="40" y="78" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#f5b301">In production · private code</text>
+</svg>

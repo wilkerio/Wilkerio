@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/generate-readme-art.mjs"
+      - "scripts/generate-section-art.mjs"
 
 permissions:
   contents: write
@@ -24,10 +25,12 @@ jobs:
         run: node scripts/generate-readme-art.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: gerar SVGs das secoes (art/)
+        run: node scripts/generate-section-art.mjs
       - name: commit se mudou
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add heatmap.svg header.svg stack.svg languages.svg badges.svg
+          git add heatmap.svg header.svg stack.svg languages.svg badges.svg art
           git diff --cached --quiet || git commit -m "chore: atualizar arte do README [skip ci]"
           git push

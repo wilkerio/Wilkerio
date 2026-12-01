@@ -12,7 +12,7 @@
 I turn <strong>business workflows</strong> into <strong>software people actually use</strong>:<br>CRMs, web systems, API integrations and AI automation.
 </p>
 
-<p><strong>🟢 Open to work: full-time (employee or contractor), fully remote, Brazil and worldwide.</strong></p>
+<img src="./art/en/open-to-work.svg" width="900" alt="Open to work: full-time (employee or contractor), fully remote, Brazil and worldwide." />
 
 <br>
 
@@ -32,15 +32,15 @@ I turn <strong>business workflows</strong> into <strong>software people actually
 
 </div>
 
----
+<div align="center"><img src="./art/divider.svg" width="900" alt="Separator" /></div>
 
-## 👋 About
+## <img src="./art/en/h-about.svg" width="900" alt="About" />
 
 I'm a Full Stack developer based in **Brasília, Brazil**, building software since **2020**, and founder of **[Wilker Soluções Digitais](https://wilkerdigital.com.br)**. I design, build and ship web systems, CRMs, SaaS platforms and automations for companies across Brazil.
 
 I start from the customer's process, understand the rules and deliver something simpler to operate, maintain and scale: from the interface to APIs, the database and integrations.
 
-## 🧩 What I build
+## <img src="./art/en/h-build.svg" width="900" alt="What I build" />
 
 | Area | What I deliver |
 |---|---|
@@ -49,25 +49,21 @@ I start from the customer's process, understand the rules and deliver something 
 | 🧠 **Applied AI** | Agents and assistants inside real workflows, with send limits and human handoff |
 | 🌐 **Web** | Fast sites and applications running in production for real clients |
 
-## 🛠️ Stack
+## <img src="./art/en/h-stack.svg" width="900" alt="Stack" />
 
-**Front end:** TypeScript · JavaScript · React · Vite · Tailwind CSS<br>
-**Back end:** Node.js · Python · Go (reading and maintenance) · REST APIs<br>
-**Data:** PostgreSQL · Supabase · SQLite<br>
-**Infra:** Docker · nginx · Linux · GitHub Actions<br>
-**Security:** authentication, row-level security, OWASP practices and LGPD
+<div align="center"><img src="./art/en/stack-chips.svg" width="900" alt="Front end: TypeScript · JavaScript · React · Vite · Tailwind CSS | Back end: Node.js · Python · Go (reading and maintenance) · REST APIs | Data: PostgreSQL · Supabase · SQLite | Infra: Docker · nginx · Linux · GitHub Actions | Security: authentication, row-level security, OWASP practices and LGPD" /></div>
 
 <div align="center">
 <img src="./languages-en.svg" width="700" alt="Language distribution across public repositories" />
 </div>
 
-## ⭐ Selected work
+## <img src="./art/en/h-work.svg" width="900" alt="Selected work" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 [Warhex.io](https://github.com/wilkerio/Warhex.io)
+<a href="https://github.com/wilkerio/Warhex.io"><img src="./art/en/card-warhex.svg" width="440" alt="Warhex.io" /></a>
 
 **Real-time multiplayer game.**
 
@@ -78,7 +74,7 @@ Go server over WebSocket, JavaScript client, authentication, load balancer, Disc
 </td>
 <td width="50%" valign="top">
 
-### ✂️ [Recorte](https://github.com/wilkerio/meurecorter)
+<a href="https://github.com/wilkerio/meurecorter"><img src="./art/en/card-recorte.svg" width="440" alt="Recorte" /></a>
 
 **Barbershop management SaaS.**
 
@@ -91,7 +87,7 @@ Scheduling, clients, finances and a members club, with a public page per shop. R
 <tr>
 <td width="50%" valign="top">
 
-### 📇 Wilker Digital CRM
+<img src="./art/en/card-crm.svg" width="440" alt="Wilker Digital CRM" />
 
 **In production (private code).**
 
@@ -102,7 +98,7 @@ Lead capture, sales funnel, signed contracts, Pix and card billing with automati
 </td>
 <td width="50%" valign="top">
 
-### 💼 Credit platform (Fortis One)
+<img src="./art/en/card-fortis.svg" width="440" alt="Credit platform (Fortis One)" />
 
 **In production (private code).**
 
@@ -114,13 +110,38 @@ CRM and credit operations with a document portal and AI analysis, 161 backend fu
 </tr>
 </table>
 
-## 🎓 Training
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-crm-yampi.svg" width="440" alt="CRM integrated with an online store (Yampi)" /><br><sub>CRM integrated with an online store (Yampi)</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-whatsapp-ia.svg" width="440" alt="AI-powered WhatsApp customer service (portfolio project)" /><br><sub>AI-powered WhatsApp customer service (portfolio project)</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-cacambas.svg" width="440" alt="Management system for dumpster rental companies" /><br><sub>Management system for dumpster rental companies</sub></td>
+<td width="50%" align="center" valign="top"><img src="./art/shot-sistema-clinicas.svg" width="440" alt="Management system for clinics" /><br><sub>Management system for clinics</sub></td>
+</tr>
+</table>
+
+<div align="center"><sub>Portfolio samples, as shown on wilkerdigital.com.br.</sub></div>
+
+## <img src="./art/en/h-training.svg" width="900" alt="Training" />
 
 Six in-person certificates from **Escola SAGA** (3 months each, attendance above 85%): Digital Painting, Image Compositing, Visual Effects and Motion Graphics, and Audiovisual Editing (Photoshop, Premiere and After Effects).
 
-## 📫 Let's talk
+## <img src="./art/en/h-talk.svg" width="900" alt="Let's talk" />
 
 I'm looking for a full-time **Full Stack Developer** position on a remote team. If you're hiring, reach out:
+
+<div align="center">
+<a href="https://wa.me/5561992495005"><img src="./art/en/btn-whatsapp.svg" height="54" alt="WhatsApp" /></a>
+&nbsp;
+<a href="mailto:contato@wilkerdigital.com.br"><img src="./art/en/btn-email.svg" height="54" alt="Email" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/wilkerjunio"><img src="./art/en/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://wilkerdigital.com.br"><img src="./art/en/btn-site.svg" height="54" alt="Website" /></a>
+&nbsp;
+<a href="https://wilkerdigital.com.br/assets/curriculo-wilker-junio.pdf"><img src="./art/en/btn-cv.svg" height="54" alt="Resume (PDF)" /></a>
+</div>
 
 - 💬 WhatsApp: [+55 61 99249-5005](https://wa.me/5561992495005)
 - ✉️ Email: [contato@wilkerdigital.com.br](mailto:contato@wilkerdigital.com.br)
