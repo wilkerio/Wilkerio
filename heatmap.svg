@@ -8,7 +8,7 @@
     .legend-label { font: 400 10px "Cascadia Code","Fira Code",monospace; fill: #6e7681; }
   </style>
   <rect width="100%" height="100%" fill="#0d1117" rx="8"/>
-  <text x="20" y="18" class="total">4558 contribuições no último ano</text>
+  <text x="20" y="18" class="total">4562 contribuições no último ano</text>
   <text x="20" y="34" class="month">nov</text>
 <text x="34" y="34" class="month">dez</text>
 <text x="90" y="34" class="month">jan</text>
