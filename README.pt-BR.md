@@ -26,7 +26,7 @@ Transformo <strong>processos de negócio</strong> em <strong>software que as pes
 &nbsp;
 <a href="https://www.workana.com/freelancer/2544f3280e4cff66b6f68d4bec4a2b88"><img src="https://img.shields.io/badge/Workana-perfil-00a650?style=for-the-badge" alt="Workana" /></a>
 
-<br><br>
+<br>
 
 <img src="./stack.svg" width="756" alt="Linguagens e ferramentas" />
 
@@ -42,7 +42,7 @@ Começo pelo processo do cliente, entendo as regras e entrego algo mais simples 
 
 ## 🧩 O que eu construo
 
-| | |
+| �rea | O que eu entrego |
 |---|---|
 | 🏢 **Sistemas de negócio** | CRMs sob medida, painéis, funis, contratos, cobrança por Pix e cartão, permissões |
 | ⚙️ **Integrações e automação** | APIs, webhooks, WhatsApp, Instagram (API oficial da Meta), pagamentos e e-mail |
