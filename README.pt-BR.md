@@ -42,7 +42,7 @@ Começo pelo processo do cliente, entendo as regras e entrego algo mais simples 
 
 ## 🧩 O que eu construo
 
-| �rea | O que eu entrego |
+| Área | O que eu entrego |
 |---|---|
 | 🏢 **Sistemas de negócio** | CRMs sob medida, painéis, funis, contratos, cobrança por Pix e cartão, permissões |
 | ⚙️ **Integrações e automação** | APIs, webhooks, WhatsApp, Instagram (API oficial da Meta), pagamentos e e-mail |
