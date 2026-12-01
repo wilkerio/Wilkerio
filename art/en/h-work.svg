@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Selected work"><title>Selected work</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a5c"/><stop offset="1" stop-color="#050b1f"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#1677ff" stop-opacity="0"/><stop offset=".25" stop-color="#1677ff"/><stop offset=".75" stop-color="#2ee6ff"/><stop offset="1" stop-color="#2ee6ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#9fe9ff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect x="1" y="1" width="898" height="62" rx="14" fill="url(#bg)" stroke="#2ee6ff" stroke-opacity=".28" stroke-width="2"/>
+<rect x="22" y="16" width="6" height="32" rx="3" fill="#f5b301"/>
+<text x="46" y="42" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">Selected work</text>
+<circle cx="868" cy="32" r="5" fill="#2ee6ff"><animate attributeName="opacity" values=".35;1;.35" dur="3.2s" repeatCount="indefinite"/></circle>
+<rect x="-300" y="1" width="300" height="62" fill="url(#sw)"><animate attributeName="x" values="-300;900;900" keyTimes="0;.45;1" dur="8s" repeatCount="indefinite"/></rect>
+</svg>
