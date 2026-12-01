@@ -437,13 +437,13 @@ function buildNeofetchSvg({ total, days }, profile) {
 function buildHeaderSvg() {
   const width = 900;
   const height = 220;
-  const mark = "WILKERIO";
-  const tagline = "full-stack engineer & application security";
-  const sub = "Construo o sistema e depois tento invadir ele.";
+  const mark = "WILKER JÚNIO";
+  const tagline = "full stack javascript developer";
+  const sub = "Do processo do cliente ao sistema no ar.";
   const focus = [
-    "SaaS multi-tenant (Supabase / RLS)",
-    "Pentest com agente de IA (Strix)",
-    "CI/CD com gates de segurança",
+    "CRMs e sistemas de gestão sob medida",
+    "Integrações, APIs e automação com IA",
+    "Segurança, LGPD e deploy em produção",
     "Full-stack TypeScript / React / Node",
   ];
   const dividerX = 528;
@@ -455,7 +455,7 @@ function buildHeaderSvg() {
     })
     .join("\n");
 
-  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wilkerio — full-stack engineer e segurança de aplicações">
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wilker Júnio — desenvolvedor full stack JavaScript">
   <defs>
     <radialGradient id="glow" cx="30%" cy="38%" r="75%">
       <stop offset="0%" stop-color="#2a2010" stop-opacity="0.9"/>
