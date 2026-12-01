@@ -1,0 +1,78 @@
+﻿<!doctype html><html><head><meta charset="utf-8"><title>Banner</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;background:#020308;overflow:hidden}
+#wrap{position:relative;width:1584px;height:396px;overflow:hidden;font-family:Inter,sans-serif;color:#fff}
+canvas{position:absolute;inset:0;width:1584px;height:396px}
+#shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,3,8,.92) 0%,rgba(2,3,8,.78) 52%,rgba(2,3,8,0) 76%)}
+#frame{position:absolute;inset:0;box-shadow:inset 0 0 0 2px rgba(46,230,255,.18)}
+#left{position:absolute;left:72px;top:46px;width:760px}
+.kick{font-size:22px;font-weight:700;letter-spacing:.3em;color:#9fb2d4;text-transform:uppercase}
+h1{margin:10px 0 0;font-size:104px;line-height:1;font-weight:900;letter-spacing:-.03em;background:linear-gradient(180deg,#fff,#c3d2ea);-webkit-background-clip:text;color:transparent}
+.role{margin-top:14px;white-space:nowrap;font-size:36px;font-weight:800;color:#2ee6ff;letter-spacing:-.01em}
+.prop{margin-top:10px;font-size:27px;font-weight:500;color:#b7c4dd}
+.band{position:absolute;left:72px;bottom:44px;display:flex;align-items:center;gap:14px;padding:12px 26px;border-radius:40px;background:rgba(245,179,1,.14);border:2px solid #f5b301;color:#ffd35a;font-size:26px;font-weight:800;letter-spacing:.02em}
+.dot{width:14px;height:14px;border-radius:50%;background:#f5b301;box-shadow:0 0 12px #f5b301}
+#focus{position:absolute;left:840px;top:86px;width:340px;list-style:none;margin:0;padding:0}
+#focus li{display:flex;gap:16px;margin-bottom:26px;font-size:25px;font-weight:600;line-height:1.25;color:#e8eefb}
+#focus li i{flex:none;width:5px;border-radius:3px;background:linear-gradient(#2ee6ff,#1677ff)}
+</style></head><body>
+<div id="wrap"><canvas id="c" width="1584" height="396"></canvas><div id="shade"></div><div id="frame"></div>
+<div id="left"><div class="kick" id="kick"></div><h1>Wilker Júnio</h1><div class="role" id="role"></div><div class="prop" id="prop"></div></div>
+<ul id="focus"></ul><div class="band"><span class="dot"></span><span id="band"></span></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const T = {
+ pt:{kick:'Wilker Soluções Digitais',role:'Desenvolvedor Full Stack JavaScript',prop:'Software sob medida para operações reais.',band:'Aberto a vaga remota',f:['CRMs e sistemas de gestão sob medida','Integrações, APIs e automação com IA','Segurança, LGPD e deploy em produção']},
+ en:{kick:'Wilker Soluções Digitais',role:'Full Stack JavaScript Developer',prop:'Custom software for real operations.',band:'Open to remote work',f:['Custom CRMs and management systems','Integrations, APIs and AI automation','Security, LGPD and production deploy']}};
+const L = T[new URLSearchParams(location.search).get('lang')==='en'?'en':'pt'];
+document.getElementById('kick').textContent=L.kick; document.getElementById('role').textContent=L.role; document.getElementById('prop').textContent=L.prop; document.getElementById('band').textContent=L.band;
+document.getElementById('focus').innerHTML=L.f.map(x=>`<li><i></i><span>${x}</span></li>`).join('');
+await Promise.all([document.fonts.load('900 40px Inter'),document.fonts.load('800 40px Inter'),document.fonts.load('600 40px Inter'),document.fonts.load('500 40px Inter'),document.fonts.load('700 40px Inter')]);
+const W=1584,H=396,DUR=4,TAU=Math.PI*2;
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(W,H,false);renderer.setClearColor(0x020308,1);
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+const scene=new THREE.Scene();
+{const env=new THREE.Scene();env.add(new THREE.Mesh(new THREE.SphereGeometry(30,32,16),new THREE.MeshBasicMaterial({color:0x03060f,side:THREE.BackSide})));
+ const box=(w,h,color,pos)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color,side:THREE.DoubleSide}));m.position.set(...pos);m.lookAt(0,0,0);env.add(m);};
+ box(14,5,new THREE.Color(6,6,6.5),[0,10,2]);box(3,14,new THREE.Color(.4,3.2,4.5),[-10,0,3]);box(3,14,new THREE.Color(.3,1.1,5),[10,1,-2]);box(16,1.2,new THREE.Color(3,3.4,4),[0,-2,11]);box(6,3,new THREE.Color(1.2,.9,.4),[6,-8,6]);
+ scene.environment=new THREE.PMREMGenerator(renderer).fromScene(env,0.02).texture;}
+const camera=new THREE.PerspectiveCamera(28,W/H,.1,200);camera.position.set(0,0,16);
+scene.add(new THREE.AmbientLight(0x3a4f80,1.1));
+const a=new THREE.PointLight(0xffffff,160,40);a.position.set(8,4,10);scene.add(a);
+const b=new THREE.PointLight(0x2ee6ff,90,40);b.position.set(4,3,6);scene.add(b);
+const c=new THREE.PointLight(0x2ee6ff,120,60);c.position.set(16,5,9);scene.add(c);
+const rim=new THREE.DirectionalLight(0x8fb6ff,1.4);rim.position.set(-6,4,-4);scene.add(rim);
+const GT=(()=>{const cv=document.createElement('canvas');cv.width=cv.height=256;const g=cv.getContext('2d');const r=g.createRadialGradient(128,128,0,128,128,128);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.25,'rgba(255,255,255,.35)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,256,256);return new THREE.CanvasTexture(cv);})();
+const glow=(col,s,op)=>{const m=new THREE.Sprite(new THREE.SpriteMaterial({map:GT,color:col,transparent:true,opacity:op,blending:THREE.AdditiveBlending,depthWrite:false}));m.scale.set(s,s,1);return m;};
+let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const dust=(()=>{const n=500,p=new Float32Array(n*3);for(let i=0;i<n;i++){p[i*3]=(rnd()-.2)*40-6+12;p[i*3+1]=(rnd()-.5)*10;p[i*3+2]=-rnd()*15;}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));return new THREE.Points(g,new THREE.PointsMaterial({color:0x8fb6ff,size:.05,transparent:true,opacity:.55,depthWrite:false,blending:THREE.AdditiveBlending}));})();scene.add(dust);
+const bgA=glow(0x1677ff,26,.35);bgA.position.set(10.9,0,-6);scene.add(bgA);
+const bgB=glow(0x2ee6ff,16,.14);bgB.position.set(-6,-3,-10);scene.add(bgB);
+const bok=Array.from({length:9},(_,i)=>{const g=glow([0x2ee6ff,0x1677ff,0xf5b301][i%3],1+(i%4)*.5,.2);g.userData={x:2+rnd()*14,y:(rnd()-.5)*7,z:-2-rnd()*5,ph:rnd()*TAU};scene.add(g);return g;});
+const floor=new THREE.GridHelper(80,80,0x1677ff,0x1677ff);floor.position.y=-3.9;floor.material.transparent=true;floor.material.opacity=.12;scene.add(floor);
+const wG=new THREE.Group();wG.position.set(10.9,-.1,0);scene.add(wG);
+const sh=new THREE.Shape();[[-3,2],[-2,2],[-1.2,-.45],[-.45,1.05],[.45,1.05],[1.2,-.45],[2,2],[3,2],[1.75,-2],[.85,-2],[0,.05],[-.85,-2],[-1.75,-2]].forEach(([x,y],i)=>i?sh.lineTo(x,y):sh.moveTo(x,y));
+const geo=new THREE.ExtrudeGeometry(sh,{depth:.7,bevelEnabled:true,bevelThickness:.12,bevelSize:.08,bevelSegments:4});geo.center();
+const wm=new THREE.Mesh(geo,new THREE.MeshPhysicalMaterial({color:0xf4f8ff,metalness:1,roughness:.12,clearcoat:1,clearcoatRoughness:.03,envMapIntensity:6}));wm.scale.setScalar(.92);wG.add(wm);
+const piv=new THREE.Group();piv.rotation.set(1.15,.35,-.35);wG.add(piv);
+const spin=new THREE.Group();piv.add(spin);
+spin.add(new THREE.Mesh(new THREE.TorusGeometry(3.7,.08,24,260),new THREE.MeshPhysicalMaterial({color:0x2ee6ff,emissive:0x1677ff,emissiveIntensity:2.4,roughness:.15})));
+spin.add(new THREE.Mesh(new THREE.TorusGeometry(3.7,.4,16,200),new THREE.MeshBasicMaterial({color:0x2ee6ff,transparent:true,opacity:.07,blending:THREE.AdditiveBlending,depthWrite:false})));
+// esfera orbital para a rotacao ser visivel
+const orb=new THREE.Mesh(new THREE.SphereGeometry(.16,24,16),new THREE.MeshBasicMaterial({color:0xaef3ff}));orb.position.set(3.7,0,0);spin.add(orb);
+const halo=glow(0x1677ff,11,.5);halo.position.z=-2;wG.add(halo);
+window.DUR=DUR;
+window.renderAt=t=>{const p=(t%DUR)/DUR*TAU;
+ wG.rotation.y=.38*Math.sin(p);wG.rotation.x=.07*Math.sin(p+1.2);wG.position.y=-.1+.12*Math.sin(p);
+ spin.rotation.z=p;
+ bok.forEach(g=>{const u=g.userData;g.position.set(u.x,u.y+.25*Math.sin(p+u.ph),u.z);});
+ dust.position.y=.2*Math.sin(p);dust.rotation.y=.03*Math.sin(p);
+ renderer.render(scene,camera);};
+window.renderAt(0);window.__ready=true;
+</script></body></html>
+
+
