@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./header-pt-BR.svg" width="900" alt="Wilker Júnio, Desenvolvedor Full Stack" />
+<img src="./banner-pt-BR.webp" width="900" alt="Wilker Júnio, Desenvolvedor Full Stack" />
 
-<br><br>
-
-<h1>Wilker Júnio</h1>
+<br>
 
 <h3>Desenvolvedor Full Stack JavaScript · TypeScript · React · Node.js · Supabase</h3>
 
@@ -53,10 +51,10 @@ Começo pelo processo do cliente, entendo as regras e entrego algo mais simples 
 
 ## 🛠️ Stack
 
-**Front-end:** TypeScript · JavaScript · React · Vite · Tailwind CSS
-**Back-end:** Node.js · Python · Go (leitura e manutenção) · APIs REST
-**Dados:** PostgreSQL · Supabase · SQLite
-**Infra:** Docker · nginx · Linux · GitHub Actions
+**Front-end:** TypeScript · JavaScript · React · Vite · Tailwind CSS<br>
+**Back-end:** Node.js · Python · Go (leitura e manutenção) · APIs REST<br>
+**Dados:** PostgreSQL · Supabase · SQLite<br>
+**Infra:** Docker · nginx · Linux · GitHub Actions<br>
 **Segurança:** autenticação, permissões (RLS), boas práticas da OWASP e LGPD
 
 <div align="center">

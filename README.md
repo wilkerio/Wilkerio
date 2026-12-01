@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./header.svg" width="900" alt="Wilker Júnio, Full Stack Developer" />
+<img src="./banner.webp" width="900" alt="Wilker Júnio, Full Stack Developer" />
 
-<br><br>
-
-<h1>Wilker Júnio</h1>
+<br>
 
 <h3>Full Stack JavaScript Developer · TypeScript · React · Node.js · Supabase</h3>
 
@@ -53,10 +51,10 @@ I start from the customer's process, understand the rules and deliver something 
 
 ## 🛠️ Stack
 
-**Front end:** TypeScript · JavaScript · React · Vite · Tailwind CSS
-**Back end:** Node.js · Python · Go (reading and maintenance) · REST APIs
-**Data:** PostgreSQL · Supabase · SQLite
-**Infra:** Docker · nginx · Linux · GitHub Actions
+**Front end:** TypeScript · JavaScript · React · Vite · Tailwind CSS<br>
+**Back end:** Node.js · Python · Go (reading and maintenance) · REST APIs<br>
+**Data:** PostgreSQL · Supabase · SQLite<br>
+**Infra:** Docker · nginx · Linux · GitHub Actions<br>
 **Security:** authentication, row-level security, OWASP practices and LGPD
 
 <div align="center">
