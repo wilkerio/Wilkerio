@@ -10,7 +10,7 @@ const WORKANA = "https://www.workana.com/freelancer/2544f3280e4cff66b6f68d4bec4a
 const T = {
   en: {
     file: "README.md", dir: "en", other: ["./README.pt-BR.md", "🇧🇷 Ler em português"],
-    bannerAlt: "Wilker Júnio, Full Stack Developer",
+    banner: "banner.webp", bannerAlt: "Wilker Júnio, Full Stack Developer",
     h3: "Full Stack JavaScript Developer · TypeScript · React · Node.js · Supabase",
     pitch: "I turn <strong>business workflows</strong> into <strong>software people actually use</strong>:<br>CRMs, web systems, API integrations and AI automation.",
     bandAlt: "Open to work: full-time (employee or contractor), fully remote, Brazil and worldwide.",
@@ -44,7 +44,7 @@ const T = {
   },
   pt: {
     file: "README.pt-BR.md", dir: "pt-BR", other: ["./README.md", "🇺🇸 Read in English"],
-    bannerAlt: "Wilker Júnio, Desenvolvedor Full Stack",
+    banner: "banner-pt-BR.webp", bannerAlt: "Wilker Júnio, Desenvolvedor Full Stack",
     h3: "Desenvolvedor Full Stack JavaScript · TypeScript · React · Node.js · Supabase",
     pitch: "Transformo <strong>processos de negócio</strong> em <strong>software que as pessoas usam de verdade</strong>:<br>CRMs, sistemas web, integrações de API e automação com IA.",
     bandAlt: "Aberto a oportunidades: vaga fixa (CLT ou PJ), 100% remoto, Brasil e exterior.",
@@ -93,7 +93,7 @@ function build(t) {
   const bld = ([ic, title, desc]) => `<td width="50%" valign="top">\n\n**${ic} ${title}**\n\n${desc}\n\n</td>`;
   return `<div align="center">
 
-<img src="./banner.webp" width="900" alt="${t.bannerAlt}" />
+<img src="./${t.banner}" width="900" alt="${t.bannerAlt}" />
 
 <br>
 

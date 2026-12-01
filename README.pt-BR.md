@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.webp" width="900" alt="Wilker Júnio, Desenvolvedor Full Stack" />
+<img src="./banner-pt-BR.webp" width="900" alt="Wilker Júnio, Desenvolvedor Full Stack" />
 
 <br>
 
