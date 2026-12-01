@@ -52,18 +52,18 @@
   <g transform="translate(568, 78)">
     <text x="0" y="0" class="eyebrow">FOCO</text>
     <g transform="translate(0, 22)">
-      <g class="focus-row" style="animation-delay:0.55s"><text x="0" y="0" class="focus-mark">›</text><text x="16" y="0" class="focus">SaaS multi-tenant (Supabase / RLS)</text></g>
-<g class="focus-row" style="animation-delay:0.65s"><text x="0" y="26" class="focus-mark">›</text><text x="16" y="26" class="focus">Pentest com agente de IA (Strix)</text></g>
-<g class="focus-row" style="animation-delay:0.75s"><text x="0" y="52" class="focus-mark">›</text><text x="16" y="52" class="focus">CI/CD com gates de segurança</text></g>
+      <g class="focus-row" style="animation-delay:0.55s"><text x="0" y="0" class="focus-mark">›</text><text x="16" y="0" class="focus">CRMs e sistemas de gestão sob medida</text></g>
+<g class="focus-row" style="animation-delay:0.65s"><text x="0" y="26" class="focus-mark">›</text><text x="16" y="26" class="focus">Integrações, APIs e automação com IA</text></g>
+<g class="focus-row" style="animation-delay:0.75s"><text x="0" y="52" class="focus-mark">›</text><text x="16" y="52" class="focus">Segurança, LGPD e deploy em produção</text></g>
 <g class="focus-row" style="animation-delay:0.85s"><text x="0" y="78" class="focus-mark">›</text><text x="16" y="78" class="focus">Full-stack TypeScript / React / Node</text></g>
     </g>
   </g>
 
   <g transform="translate(64, 100)">
-    <text x="0" y="0" class="mark">WILKERIO</text>
+    <text x="0" y="0" class="mark">WILKER JÚNIO</text>
     <rect class="rule-anim" x="0" y="14" width="400" height="2" fill="url(#rule)"/>
-    <text x="0" y="42" class="tag">full-stack engineer &amp; application security</text>
-    <text x="0" y="72" class="sub">Construo o sistema e depois tento invadir ele.</text>
+    <text x="0" y="42" class="tag">full stack javascript developer</text>
+    <text x="0" y="72" class="sub">Do processo do cliente ao sistema no ar.</text>
     <rect class="cursor" x="0" y="60" width="9" height="16"/>
   </g>
 </svg>
