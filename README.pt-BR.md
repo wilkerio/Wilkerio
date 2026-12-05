@@ -162,17 +162,6 @@ Captação de leads, funil, contratos com assinatura, cobrança por Pix e cartã
 <sub>Node.js · SQLite · Evolution API · Docker</sub>
 
 </td>
-<td width="50%" valign="top">
-
-<img src="./art/pt-BR/card-fortis.svg" width="440" alt="Plataforma de crédito (Fortis One)" />
-
-**Em produção (código privado).**
-
-CRM e operações de crédito, com portal de documentos e análise por IA, 161 funções de backend e 227 migrações.
-
-<sub>React · Supabase · Deno · RLS</sub>
-
-</td>
 </tr>
 </table>
 

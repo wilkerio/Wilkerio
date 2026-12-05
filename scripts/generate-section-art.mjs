@@ -102,7 +102,7 @@ const L = {
     h: ["About", "What I build", "Stack", "Selected work", "Training", "Let's talk"],
     stack: [["Front end", ["TypeScript", "JavaScript", "React", "Vite", "Tailwind CSS"]], ["Back end", ["Node.js", "Python", "Go (reading and maintenance)", "REST APIs"]], ["Data", ["PostgreSQL", "Supabase", "SQLite"]], ["Infra", ["Docker", "nginx", "Linux", "GitHub Actions"]], ["Security", ["authentication", "row-level security", "OWASP practices", "LGPD"]]],
     stackTitle: "Stack: Front end, Back end, Data, Infra and Security",
-    cards: [["Warhex.io", "Public repository", CYAN], ["Recorte", "Public repository", BLUE], ["Wilker Digital CRM", "In production · private code", GOLD], ["Credit platform (Fortis One)", "In production · private code", CYAN]],
+    cards: [["Warhex.io", "Public repository", CYAN], ["Recorte", "Public repository", BLUE], ["Wilker Digital CRM", "In production · private code", GOLD]],
     band: ["Open to a full-time remote role", "Employee or contractor · Fully remote · Brazil and worldwide", "Open to work: full-time (employee or contractor), fully remote, Brazil and worldwide."],
     btn: ["WhatsApp", "Email", "LinkedIn", "Website", "Resume (PDF)"],
   },
@@ -110,7 +110,7 @@ const L = {
     h: ["Sobre", "O que eu construo", "Stack", "Projetos em destaque", "Formação", "Vamos conversar"],
     stack: [["Front-end", ["TypeScript", "JavaScript", "React", "Vite", "Tailwind CSS"]], ["Back-end", ["Node.js", "Python", "Go (leitura e manutenção)", "APIs REST"]], ["Dados", ["PostgreSQL", "Supabase", "SQLite"]], ["Infra", ["Docker", "nginx", "Linux", "GitHub Actions"]], ["Segurança", ["autenticação", "permissões (RLS)", "boas práticas da OWASP", "LGPD"]]],
     stackTitle: "Stack: Front-end, Back-end, Dados, Infra e Segurança",
-    cards: [["Warhex.io", "Repositório público", CYAN], ["Recorte", "Repositório público", BLUE], ["CRM da Wilker Digital", "Em produção · código privado", GOLD], ["Plataforma de crédito (Fortis One)", "Em produção · código privado", CYAN]],
+    cards: [["Warhex.io", "Repositório público", CYAN], ["Recorte", "Repositório público", BLUE], ["CRM da Wilker Digital", "Em produção · código privado", GOLD]],
     band: ["Aberto a vaga fixa remota", "CLT ou PJ · 100% remoto · Brasil e exterior", "Aberto a oportunidades: vaga fixa (CLT ou PJ), 100% remoto, Brasil e exterior."],
     btn: ["WhatsApp", "E-mail", "LinkedIn", "Site", "Currículo (PDF)"],
   },
@@ -123,7 +123,7 @@ for (const [lang, t] of Object.entries(L)) {
   const dir = `art/${lang}`; mkdirSync(dir, { recursive: true });
   ["about", "build", "stack", "work", "training", "talk"].forEach((k, i) => writeFileSync(`${dir}/h-${k}.svg`, header(t.h[i])));
   writeFileSync(`${dir}/stack-chips.svg`, stack(t.stack, t.stackTitle));
-  ["warhex", "recorte", "crm", "fortis"].forEach((k, i) => writeFileSync(`${dir}/card-${k}.svg`, card(...t.cards[i])));
+  ["warhex", "recorte", "crm"].forEach((k, i) => writeFileSync(`${dir}/card-${k}.svg`, card(...t.cards[i])));
   writeFileSync(`${dir}/open-to-work.svg`, band(t.band[0], t.band[1], t.band[2]));
   ["whatsapp", "email", "linkedin", "site", "cv"].forEach((k, i) => writeFileSync(`${dir}/btn-${k}.svg`, button(t.btn[i], BTNC[i])));
 }

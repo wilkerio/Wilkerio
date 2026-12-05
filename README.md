@@ -162,17 +162,6 @@ Lead capture, sales funnel, signed contracts, Pix and card billing with automati
 <sub>Node.js · SQLite · Evolution API · Docker</sub>
 
 </td>
-<td width="50%" valign="top">
-
-<img src="./art/en/card-fortis.svg" width="440" alt="Credit platform (Fortis One)" />
-
-**In production (private code).**
-
-CRM and credit operations with a document portal and AI analysis, 161 backend functions and 227 database migrations.
-
-<sub>React · Supabase · Deno · RLS</sub>
-
-</td>
 </tr>
 </table>
 
