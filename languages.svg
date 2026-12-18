@@ -13,14 +13,14 @@
   <text x="0" y="18" class="title">DISTRIBUIÇÃO DE LINGUAGEM NOS REPOSITÓRIOS (bytes de código real)</text>
   <g clip-path="inset(0 round 4px)">
     <rect x="0" y="36" width="700" height="14" fill="#161b22"/>
-    <g transform="translate(0, 36)"><rect class="seg" style="animation-delay:0.00s" width="217.2222150338611" height="14" fill="#3178c6"/></g>
-<g transform="translate(217.2222150338611, 36)"><rect class="seg" style="animation-delay:0.08s" width="190.99967100874318" height="14" fill="#f1e05a"/></g>
-<g transform="translate(408.2218860426043, 36)"><rect class="seg" style="animation-delay:0.16s" width="113.88767334880221" height="14" fill="#e34c26"/></g>
-<g transform="translate(522.1095593914065, 36)"><rect class="seg" style="animation-delay:0.24s" width="99.48643637561511" height="14" fill="#663399"/></g>
-<g transform="translate(621.5959957670216, 36)"><rect class="seg" style="animation-delay:0.32s" width="68.22556412667457" height="14" fill="#00ADD8"/></g>
-<g transform="translate(689.8215598936962, 36)"><rect class="seg" style="animation-delay:0.40s" width="8.810114349385321" height="14" fill="#3572A5"/></g>
-<g transform="translate(698.6316742430815, 36)"><rect class="seg" style="animation-delay:0.48s" width="0.740400020278249" height="14" fill="#336790"/></g>
-<g transform="translate(699.3720742633598, 36)"><rect class="seg" style="animation-delay:0.56s" width="0.6279257366402717" height="14" fill="#484f58"/></g>
+    <g transform="translate(0, 36)"><rect class="seg" style="animation-delay:0.00s" width="217.26588102358278" height="14" fill="#3178c6"/></g>
+<g transform="translate(217.26588102358278, 36)"><rect class="seg" style="animation-delay:0.08s" width="190.8973518093436" height="14" fill="#f1e05a"/></g>
+<g transform="translate(408.1632328329264, 36)"><rect class="seg" style="animation-delay:0.16s" width="113.91056703844211" height="14" fill="#e34c26"/></g>
+<g transform="translate(522.0737998713685, 36)"><rect class="seg" style="animation-delay:0.24s" width="99.50643512992092" height="14" fill="#663399"/></g>
+<g transform="translate(621.5802350012893, 36)"><rect class="seg" style="animation-delay:0.32s" width="68.23927882331114" height="14" fill="#00ADD8"/></g>
+<g transform="translate(689.8195138246004, 36)"><rect class="seg" style="animation-delay:0.40s" width="8.811885357762929" height="14" fill="#3572A5"/></g>
+<g transform="translate(698.6313991823633, 36)"><rect class="seg" style="animation-delay:0.48s" width="0.7405488554223449" height="14" fill="#336790"/></g>
+<g transform="translate(699.3719480377857, 36)"><rect class="seg" style="animation-delay:0.56s" width="0.6280519622141977" height="14" fill="#484f58"/></g>
 
   </g>
   <g transform="translate(0, 84)">
