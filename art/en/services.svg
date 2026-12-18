@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Business systems · Integrations and automation · Applied AI · Web"><title>Business systems · Integrations and automation · Applied AI · Web</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1b3d"/><stop offset="1" stop-color="#060d20"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#2ee6ff" stop-opacity=".7"/><stop offset="1" stop-color="#2ee6ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#2ee6ff" stop-opacity="0"/><stop offset=".5" stop-color="#2ee6ff" stop-opacity=".55"/><stop offset="1" stop-color="#2ee6ff" stop-opacity="0"/></linearGradient>
+</defs>
+<g transform="translate(0,0)"><rect x=".5" y=".5" width="441" height="141" rx="14" fill="url(#bg)" stroke="#1f3a6b"/>
+<text x="26" y="40" font-family="'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#f5b301">01</text>
+<text x="58" y="41" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#eef3fc">Business systems</text>
+<text x="26" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">Custom CRMs, dashboards, sales funnels, contracts,</text>
+<text x="26" y="98" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">Pix and card billing, roles and permissions.</text>
+</g><g transform="translate(458,0)"><rect x=".5" y=".5" width="441" height="141" rx="14" fill="url(#bg)" stroke="#1f3a6b"/>
+<text x="26" y="40" font-family="'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#f5b301">02</text>
+<text x="58" y="41" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#eef3fc">Integrations &amp; automation</text>
+<text x="26" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">REST APIs, webhooks, WhatsApp, Instagram (official</text>
+<text x="26" y="98" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">Meta API), payment gateways and email.</text>
+</g><g transform="translate(0,158)"><rect x=".5" y=".5" width="441" height="141" rx="14" fill="url(#bg)" stroke="#1f3a6b"/>
+<text x="26" y="40" font-family="'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#f5b301">03</text>
+<text x="58" y="41" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#eef3fc">Applied AI</text>
+<text x="26" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">Agents and assistants inside real workflows, with</text>
+<text x="26" y="98" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">sending limits, review and human handoff.</text>
+</g><g transform="translate(458,158)"><rect x=".5" y=".5" width="441" height="141" rx="14" fill="url(#bg)" stroke="#1f3a6b"/>
+<text x="26" y="40" font-family="'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#f5b301">04</text>
+<text x="58" y="41" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#eef3fc">Web</text>
+<text x="26" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">Fast websites and web apps, deployed and running in</text>
+<text x="26" y="98" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93a6c8">production for real clients.</text>
+</g>
+</svg>
