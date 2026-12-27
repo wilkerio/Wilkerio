@@ -13,46 +13,46 @@
   <text x="0" y="18" class="title">DISTRIBUIÇÃO DE LINGUAGEM NOS REPOSITÓRIOS (bytes de código real)</text>
   <g clip-path="inset(0 round 4px)">
     <rect x="0" y="36" width="700" height="14" fill="#161b22"/>
-    <g transform="translate(0, 36)"><rect class="seg" style="animation-delay:0.00s" width="287.2430969378259" height="14" fill="#f1e05a"/></g>
-<g transform="translate(287.2430969378259, 36)"><rect class="seg" style="animation-delay:0.08s" width="143.84762842129945" height="14" fill="#3178c6"/></g>
-<g transform="translate(431.0907253591254, 36)"><rect class="seg" style="animation-delay:0.16s" width="96.63403754609665" height="14" fill="#00ADD8"/></g>
-<g transform="translate(527.7247629052221, 36)"><rect class="seg" style="animation-delay:0.24s" width="89.92777008404917" height="14" fill="#e34c26"/></g>
-<g transform="translate(617.6525329892712, 36)"><rect class="seg" style="animation-delay:0.32s" width="68.65648570806664" height="14" fill="#663399"/></g>
-<g transform="translate(686.3090186973378, 36)"><rect class="seg" style="animation-delay:0.40s" width="12.478561837073116" height="14" fill="#3572A5"/></g>
-<g transform="translate(698.787580534411, 36)"><rect class="seg" style="animation-delay:0.48s" width="0.4548938948949044" height="14" fill="#89e051"/></g>
-<g transform="translate(699.2424744293058, 36)"><rect class="seg" style="animation-delay:0.56s" width="0.7575255706941495" height="14" fill="#484f58"/></g>
+    <g transform="translate(0, 36)"><rect class="seg" style="animation-delay:0.00s" width="284.9756637581954" height="14" fill="#f1e05a"/></g>
+<g transform="translate(284.9756637581954, 36)"><rect class="seg" style="animation-delay:0.08s" width="151.78799175360749" height="14" fill="#3178c6"/></g>
+<g transform="translate(436.7636555118029, 36)"><rect class="seg" style="animation-delay:0.16s" width="101.96821911589363" height="14" fill="#00ADD8"/></g>
+<g transform="translate(538.7318746276965, 36)"><rect class="seg" style="animation-delay:0.24s" width="85.86134571665976" height="14" fill="#e34c26"/></g>
+<g transform="translate(624.5932203443563, 36)"><rect class="seg" style="animation-delay:0.32s" width="60.960058636504705" height="14" fill="#663399"/></g>
+<g transform="translate(685.553278980861, 36)"><rect class="seg" style="animation-delay:0.40s" width="13.167376216138418" height="14" fill="#3572A5"/></g>
+<g transform="translate(698.7206551969995, 36)"><rect class="seg" style="animation-delay:0.48s" width="0.48000395644235944" height="14" fill="#89e051"/></g>
+<g transform="translate(699.2006591534418, 36)"><rect class="seg" style="animation-delay:0.56s" width="0.7993408465581963" height="14" fill="#484f58"/></g>
 
   </g>
   <g transform="translate(0, 84)">
     <g class="leg" style="animation-delay:0.60s" transform="translate(0, 0)">
       <rect width="10" height="10" y="-9" rx="2" fill="#f1e05a"/>
       <text x="16" y="0" class="leg-name">JavaScript</text>
-      <text x="16" y="14" class="leg-pct">41.0%</text>
+      <text x="16" y="14" class="leg-pct">40.7%</text>
     </g>
 <g class="leg" style="animation-delay:0.65s" transform="translate(175, 0)">
       <rect width="10" height="10" y="-9" rx="2" fill="#3178c6"/>
       <text x="16" y="0" class="leg-name">TypeScript</text>
-      <text x="16" y="14" class="leg-pct">20.5%</text>
+      <text x="16" y="14" class="leg-pct">21.7%</text>
     </g>
 <g class="leg" style="animation-delay:0.70s" transform="translate(350, 0)">
       <rect width="10" height="10" y="-9" rx="2" fill="#00ADD8"/>
       <text x="16" y="0" class="leg-name">Go</text>
-      <text x="16" y="14" class="leg-pct">13.8%</text>
+      <text x="16" y="14" class="leg-pct">14.6%</text>
     </g>
 <g class="leg" style="animation-delay:0.75s" transform="translate(525, 0)">
       <rect width="10" height="10" y="-9" rx="2" fill="#e34c26"/>
       <text x="16" y="0" class="leg-name">HTML</text>
-      <text x="16" y="14" class="leg-pct">12.8%</text>
+      <text x="16" y="14" class="leg-pct">12.3%</text>
     </g>
 <g class="leg" style="animation-delay:0.80s" transform="translate(0, 24)">
       <rect width="10" height="10" y="-9" rx="2" fill="#663399"/>
       <text x="16" y="0" class="leg-name">CSS</text>
-      <text x="16" y="14" class="leg-pct">9.8%</text>
+      <text x="16" y="14" class="leg-pct">8.7%</text>
     </g>
 <g class="leg" style="animation-delay:0.85s" transform="translate(175, 24)">
       <rect width="10" height="10" y="-9" rx="2" fill="#3572A5"/>
       <text x="16" y="0" class="leg-name">Python</text>
-      <text x="16" y="14" class="leg-pct">1.8%</text>
+      <text x="16" y="14" class="leg-pct">1.9%</text>
     </g>
 <g class="leg" style="animation-delay:0.90s" transform="translate(350, 24)">
       <rect width="10" height="10" y="-9" rx="2" fill="#89e051"/>
